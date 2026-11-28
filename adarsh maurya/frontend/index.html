@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B1220" />
+    <meta
+      name="description"
+      content="A calmer way to discover scholarships, internships and opportunities that fit you. Your profile, applications and next steps, together in IRIS onE."
+    />
+    <title>IRIS onE — Your next chapter</title>
+    <link rel="icon" href="assets/iris-bird-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700;750;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=5" />
+    <script src="js/app.js?v=5" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <button
+      id="sidebar-backdrop"
+      class="sidebar-backdrop"
+      aria-label="Close navigation"
+      hidden
+    ></button>
+    <aside id="sidebar" class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="IRIS onE home"
+        ><img src="assets/iris-bird-logo@2x.png" alt="" /><span
+          >IRIS <span class="brand-light">onE</span></span
+        ></a
+      >
+      <div class="nav-label">YOUR WORKSPACE</div>
+      <nav id="primary-navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note">
+          <span class="note-star">✧</span>
+          <p>A little clarity.<br />A world of possibility.</p>
+          <span>Your next chapter starts here.</span>
+        </div>
+        <div class="sidebar-sync">
+          <span class="status-dot"></span
+          ><span id="sidebar-sync-label">Catalog refreshes every 12h</span>
+        </div>
+        <a class="sidebar-account" href="#profile"
+          ><span id="sidebar-avatar" class="avatar small">AM</span
+          ><span
+            ><strong id="sidebar-user-name">Your workspace</strong
+            ><small id="sidebar-user-detail">Student profile</small></span
+          ><span class="account-arrow">↗</span></a
+        >
+      </div>
+    </aside>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-start">
+          <button
+            id="menu-toggle"
+            class="icon-button mobile-menu"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          ></button
+          ><a class="home-brand" href="#home" aria-label="IRIS onE home"
+            ><img src="assets/iris-bird-logo@2x.png" alt="" /><span
+              >IRIS <span>onE</span></span
+            ></a
+          ><span id="header-location" class="header-location"
+            >Your overview</span
+          >
+        </div>
+        <nav
+          id="home-navigation"
+          class="home-navigation"
+          aria-label="Homepage navigation"
+        >
+          <a href="#home" aria-current="page">Home</a
+          ><a href="#opportunities">Opportunities</a
+          ><a href="#applications">Applications</a
+          ><a href="#ai-assistant">AI Assistant</a>
+        </nav>
+        <div class="topbar-end">
+          <button
+            id="global-search-trigger"
+            class="global-search"
+            aria-label="Search opportunities"
+          >
+            <span id="global-search-icon"></span><span>Search anything</span
+            ><kbd>⌘ K</kbd>
+          </button>
+          <div class="popover-anchor">
+            <button
+              id="notifications-trigger"
+              class="icon-button"
+              aria-label="Upcoming deadlines"
+              aria-expanded="false"
+            ></button>
+            <div id="notifications-popover" class="popover" hidden></div>
+          </div>
+          <span class="topbar-divider"></span>
+          <div class="popover-anchor">
+            <button
+              id="account-trigger"
+              class="account-trigger"
+              aria-expanded="false"
+            >
+              <span id="header-avatar" class="avatar small">AM</span
+              ><span id="header-user-name">Your profile</span
+              ><span id="account-chevron"></span>
+            </button>
+            <div
+              id="account-popover"
+              class="popover account-popover"
+              hidden
+            ></div>
+          </div>
+        </div>
+      </header>
+      <main id="main-content" tabindex="-1">
+        <section
+          id="view-home"
+          class="app-view"
+          data-view="home"
+          aria-labelledby="home-heading"
+        >
+          <div class="loading-state">
+            <span class="spinner"></span>Gathering your opportunities…
+          </div>
+        </section>
+        <section
+          id="view-opportunities"
+          class="app-view"
+          data-view="opportunities"
+          aria-labelledby="opportunities-heading"
+          hidden
+        ></section>
+        <section
+          id="view-saved"
+          class="app-view"
+          data-view="saved"
+          aria-labelledby="saved-heading"
+          hidden
+        ></section>
+        <section
+          id="view-applications"
+          class="app-view"
+          data-view="applications"
+          aria-labelledby="applications-heading"
+          hidden
+        ></section>
+        <section
+          id="view-detail"
+          class="app-view"
+          data-view="detail"
+          aria-labelledby="detail-heading"
+          hidden
+        ></section>
+        <section
+          id="view-ai-assistant"
+          class="app-view ai-view"
+          data-view="ai-assistant"
+          aria-labelledby="ai-heading"
+          hidden
+        ></section>
+        <section
+          id="view-profile"
+          class="app-view"
+          data-view="profile"
+          aria-labelledby="profile-heading"
+          hidden
+        ></section>
+        <section
+          id="view-settings"
+          class="app-view"
+          data-view="settings"
+          aria-labelledby="settings-heading"
+          hidden
+        ></section>
+        <section
+          id="view-onboarding"
+          class="app-view"
+          data-view="onboarding"
+          aria-labelledby="onboarding-heading"
+          hidden
+        ></section>
+        <section
+          id="view-login"
+          class="app-view"
+          data-view="login"
+          aria-labelledby="login-heading"
+          hidden
+        ></section>
+      </main>
+      <footer class="app-footer">
+        <span>Better Opportunities. A Brighter You.</span
+        ><span
+          >IRIS onE <span class="footer-dot">·</span> Opportunity intelligence,
+          with intention.</span
+        >
+      </footer>
+    </div>
+    <dialog
+      id="apply-options-modal"
+      class="application-dialog"
+      aria-labelledby="application-guide-title"
+    >
+      <div class="dialog-heading">
+        <div>
+          <span class="eyebrow">YOUR NEXT STEP</span>
+          <h2 id="application-guide-title">
+            Application options &amp; how to apply
+          </h2>
+        </div>
+        <button
+          class="icon-button"
+          data-action="close-modal"
+          aria-label="Close application guide"
+        ></button>
+      </div>
+      <div id="apply-options-modal-body" class="dialog-body"></div>
+    </dialog>
+    <div
+      id="toast-container"
+      class="toast-container"
+      aria-live="polite"
+      aria-atomic="false"
+    ></div>
+    <div id="route-announcer" class="sr-only" aria-live="polite"></div>
+    <input
+      id="resume-upload"
+      type="file"
+      accept=".pdf,.docx,.txt"
+      hidden
+      aria-label="Upload your resume"
+    />
+    <noscript
+      ><p class="noscript">
+        IRIS needs JavaScript to show your opportunity catalog and save your
+        progress. Please enable it in your browser.
+      </p></noscript
+    >
+  </body>
+</html>

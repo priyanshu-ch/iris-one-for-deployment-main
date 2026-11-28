@@ -1,0 +1,1 @@
+{"status":"historical_artifact_retired","note":"Old provider outputs and partial key were removed. Use scripts/check_integrations.py --live for a fresh redacted diagnostic; it never changes opportunity verification."}
